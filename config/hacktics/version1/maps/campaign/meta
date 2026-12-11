@@ -4,7 +4,7 @@ version |   name            |   filename                        |   isFile  |   
 
 2       |   Map         |   campaign_map.png                       |   1       |   /       |   1       |   /           |   loadCampaignMap |  0           |   0       |   Campaign Map
 
-2       |   Enter the Nexus        |   01-enter-the-nexus.json                   |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Enter the Nexus
+3       |   Enter the Nexus        |   01-enter-the-nexus.json                   |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Enter the Nexus
 
 5       |   Proving Grounds       |   02-proving-grounds.json                    |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Proving Grounds
 

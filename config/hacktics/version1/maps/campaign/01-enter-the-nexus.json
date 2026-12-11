@@ -908,7 +908,7 @@
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Firstly, you have been given a worker to start with. Workers are used to capture and build structures but have very limited defensive options. Click on the worker now",
+              "Text": "Firstly, you have been given a worker to start with. Workers are used to capture and build structures but have very limited defensive options. Click on the worker now.",
               "SubmitActionText": "Roger that"
             }
           ]
@@ -927,11 +927,11 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "Excellent. As the worker has no other actions at this moment, the movement range should appear. Try clicking on a square to move to. We want to make our way to the middle to capture the Encryptor defensive terrain.",
+              "Text": "Excellent. The action menu shows what the worker can do. Choose Movement, or tap the worker again to pick the top option, and its movement range will appear. Then click a highlighted square to move there. We want to make our way to the middle to capture the Encryptor defensive terrain.",
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Once the Worker has moved, its turn will end as it has no further actions that can be performed. Once all actions that can be done on a turn has been completed, click on any square to open the action menu and press 'End Turn'",
+              "Text": "Once the Worker has moved, choose Wait to finish its turn. When all your units are done, click an empty square twice to open the action menu and press 'End Turn'.",
               "SubmitActionText": "Yep"
             },
             {
@@ -962,7 +962,7 @@
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Hint: Tapping on the entity again will select the top item in the action menu.",
+              "Text": "Remember: tapping on the entity again will select the top item in the action menu.",
               "SubmitActionText": "Next"
             }
           ]
@@ -1097,7 +1097,7 @@
           "Notifications": [
             {
               "Text": "Our Virus has actions. It is a direct attack unit so it needs to be next to the enemy Virus to attack. Move our Virus in to deal with the enemy Virus.",
-              "SubmitActionText": "Lets get them!"
+              "SubmitActionText": "Let's get them!"
             }
           ]
         }
