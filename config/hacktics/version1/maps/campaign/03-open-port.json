@@ -1843,7 +1843,7 @@
       "Id": 227,
       "Position": {
         "X": 0,
-        "Y": 5
+        "Y": 4
       },
       "Type": "Worker",
       "TeamId": "TEAM_1"
@@ -1974,18 +1974,64 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "A poorly secured port gives you an opening into enemy territory - but they won't give up the ground easily.",
+              "Text": "Echo: A poorly secured port gives us a way into CyberCorp territory, but they won't give the ground up easily.",
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Your Ransomware can't attack, but its presence alone slows every hostile unit nearby. Post it in a corridor and it becomes a wall.",
+              "Text": "Echo: Your Ransomware can't attack, but it slows every enemy in a straight line from it, marked -1. Post it at the end of a corridor and it becomes a wall.",
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Your Worm moves fast and can pass straight through occupied squares. Use it to slip past a weaker guard and strike the enemy Origin directly.",
+              "Text": "Echo: The Worm hits lightly but slips through enemy lines. Hunt their DDOS, which can't fight back up close, and avoid Viruses. Only a Worker can capture their Origin.",
               "SubmitActionText": "Let's move"
             }
           ]
+        }
+      ]
+    },
+    {
+      "Name": "AllowTEAM_1",
+      "Conditions": [
+        {
+          "Type": "TURN_NUMBER"
+        }
+      ],
+      "Actions": [
+        {
+          "Type": "SUPPRESS_ENTITIES",
+          "TeamId": "TEAM_1",
+          "EntitySelector": {
+            "AllowEntities": [
+              "Worker",
+              "Virus",
+              "DDOS",
+              "Brute",
+              "Ransomware",
+              "Worm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Name": "AllowTEAM_2",
+      "Conditions": [
+        {
+          "Type": "TURN_NUMBER"
+        }
+      ],
+      "Actions": [
+        {
+          "Type": "SUPPRESS_ENTITIES",
+          "TeamId": "TEAM_2",
+          "EntitySelector": {
+            "AllowEntities": [
+              "Worker",
+              "Virus",
+              "DDOS",
+              "Brute"
+            ]
+          }
         }
       ]
     },

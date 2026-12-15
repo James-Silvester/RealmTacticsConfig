@@ -2951,7 +2951,7 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "Echo: Keep cutting. A Generator with no line behind it is just scenery.",
+              "Text": "Echo: Keep cutting. Every Compute node they lose is income they can't spend on stopping you.",
               "SubmitActionText": "Understood"
             }
           ]

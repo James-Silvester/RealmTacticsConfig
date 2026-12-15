@@ -904,11 +904,11 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "Welcome to a basic tutorial. We will be going over the basics of how to move, capture and attack.",
+              "Text": "Echo: So you followed the glitch. Good. Before I bring you to the Open Front, show me you can move, capture and fight in here.",
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Firstly, you have been given a worker to start with. Workers are used to capture and build structures but have very limited defensive options. Click on the worker now.",
+              "Text": "Echo: You start with a Worker. Workers capture terrain for your side, but they can barely fight back. Click on your Worker now.",
               "SubmitActionText": "Roger that"
             }
           ]
@@ -1012,7 +1012,7 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "Uh oh. It looks like our enemy is retaliating! They are sending a Virus against us! This could infect and destroy our worker!",
+              "Text": "Echo: CyberCorp noticed. A Virus has already hit your Worker, and a few more hits like that will destroy it!",
               "SubmitActionText": "Indeed"
             }
           ]
@@ -1073,7 +1073,7 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "We need to save our worker. Luckily we have some viruses already coded up",
+              "Text": "Echo: I've coded up two Viruses of your own. Use them to save your Worker.",
               "SubmitActionText": "Phew"
             }
           ]
