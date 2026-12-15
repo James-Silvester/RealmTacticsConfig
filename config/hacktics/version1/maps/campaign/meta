@@ -1,16 +1,16 @@
 version |   name            |   filename                        |   isFile  |   path    |   onUi    |   uiPath      |   action    |   subMeta     |   env     |   notes
 
-3       |   Campaign        |   campaign.json                   |   1       |   /       |   0       |   /           |   loadCampaign |  0           |   0       |   Tutorial
+4       |   Campaign        |   campaign.json                   |   1       |   /       |   0       |   /           |   loadCampaign |  0           |   0       |   Tutorial
 
 2       |   Map         |   campaign_map.png                       |   1       |   /       |   1       |   /           |   loadCampaignMap |  0           |   0       |   Campaign Map
 
-3       |   Enter the Nexus        |   01-enter-the-nexus.json                   |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Enter the Nexus
+4       |   Enter the Nexus        |   01-enter-the-nexus.json                   |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Enter the Nexus
 
-5       |   Proving Grounds       |   02-proving-grounds.json                    |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Proving Grounds
+6       |   Proving Grounds       |   02-proving-grounds.json                    |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Proving Grounds
 
-2       |   Open Port       |   03-open-port.json                    |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Open Port
+3       |   Open Port       |   03-open-port.json                    |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Open Port
 
-1       |   Supply Lines          |   04-supply-lines.json                     |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Supply Lines
+2       |   Supply Lines          |   04-supply-lines.json                     |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Supply Lines
 
 1       |   Zombie Horde          |   05-zombie-horde.json                     |   1       |   /       |   0       |   /           |   loadMap     |   0           |   0       |   Zombie Horde
 
@@ -36,7 +36,7 @@ version |   name            |   filename                        |   isFile  |   
 1       |   Root Access Preview   |   screenshots/10-root-access_screenshot.png |   1       |   /       |   0       |   /           |               |   0           |   0       |   Root Access preview
 
 
-1       |   Intro           |   campaignIntro.msg                       |   1       |   /       |   0       |   /           |   message     |   0           |   0       |   Introduction to the Hacktics campaign
+2       |   Intro           |   campaignIntro.msg                       |   1       |   /       |   0       |   /           |   message     |   0           |   0       |   Introduction to the Hacktics campaign
 
 1       |   Hacktics Campaign |                                 |   0       |   /       |   0       |   /           |   header      |   0           |   0       |   Test your strategic hacking skills
 

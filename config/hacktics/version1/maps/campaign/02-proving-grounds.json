@@ -1350,15 +1350,6 @@
       "TeamId": "TEAM_2"
     },
     {
-      "Id": 165,
-      "Position": {
-        "X": 11,
-        "Y": 2
-      },
-      "Type": "Brute",
-      "TeamId": "TEAM_2"
-    },
-    {
       "Id": 166,
       "Position": {
         "X": 10,
@@ -1366,6 +1357,15 @@
       },
       "Type": "Virus",
       "TeamId": "TEAM_2"
+    },
+    {
+      "Id": 167,
+      "Position": {
+        "X": 3,
+        "Y": 7
+      },
+      "Type": "Virus",
+      "TeamId": "TEAM_1"
     }
   ],
   "Stats": {
@@ -1412,20 +1412,84 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "Echo: We've got trouble. We're receiving reports of a CyberCorp attack on one of our key territories.",
+              "Text": "Echo: We've got trouble. CyberCorp has seized one of our key territories and dug in around its Origin.",
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Echo: This is your chance to show what you're capable of. I'll be here to provide guidance, but I've got urgent matters to attend to elsewhere.",
+              "Text": "Echo: This is your chance to show the Open Front what you can do. I've got urgent matters elsewhere, so this one is yours.",
               "SubmitActionText": "Next"
             },
             {
-              "Text": "Echo: The defence is in your hands now. We're counting on you to program our network to repel the CyberCorp incursion.",
-              "SubmitActionText": "Next"
-            },
-            {
-              "Text": "Echo: Remember, you've got the skills and determination to make a difference. Trust your instincts, and let's show CyberCorp what the Open Front is made of.",
+              "Text": "Echo: Take that Origin back, or wipe out the garrison. Move your units together and focus on one target at a time. Lone units get picked apart.",
               "SubmitActionText": "Let's go"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "AllowTEAM_1",
+      "Conditions": [
+        {
+          "Type": "TURN_NUMBER"
+        }
+      ],
+      "Actions": [
+        {
+          "Type": "SUPPRESS_ENTITIES",
+          "TeamId": "TEAM_1",
+          "EntitySelector": {
+            "AllowEntities": [
+              "Worker",
+              "Virus",
+              "DDOS",
+              "Brute"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Name": "AllowTEAM_2",
+      "Conditions": [
+        {
+          "Type": "TURN_NUMBER"
+        }
+      ],
+      "Actions": [
+        {
+          "Type": "SUPPRESS_ENTITIES",
+          "TeamId": "TEAM_2",
+          "EntitySelector": {
+            "AllowEntities": [
+              "Worker",
+              "Virus",
+              "DDOS",
+              "Brute"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Name": "TaughtPurchase",
+      "Conditions": [
+        {
+          "Type": "TURN_NUMBER",
+          "TurnNumber": 2
+        },
+        {
+          "Type": "CURRENT_TEAM",
+          "TeamId": "TEAM_1"
+        }
+      ],
+      "Actions": [
+        {
+          "Type": "SEND_NOTIFICATION",
+          "Notifications": [
+            {
+              "Text": "Echo: Your Origin earns credits every turn. Click on it to buy reinforcements. New units can't act until your next turn, and CyberCorp is buying too, so don't let your credits sit idle.",
+              "SubmitActionText": "Got it"
             }
           ]
         }
@@ -1445,7 +1509,7 @@
           "Type": "SEND_NOTIFICATION",
           "Notifications": [
             {
-              "Text": "DDOS units strike from range but can't move and attack in the same turn, and they fold fast if anything reaches them. Keep them behind your front line.",
+              "Text": "DDOS units strike targets 3 to 5 squares away, but can't move and attack in the same turn, and they fold fast if anything reaches them. Keep them behind your front line.",
               "SubmitActionText": "Got it"
             }
           ]
