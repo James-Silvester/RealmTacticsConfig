@@ -5,12 +5,20 @@
             "Values": {
                 "Modules": {
                     "Attack": {
+                        "AlongPathedClosestProximityAdjacentFeature_EntityTag:Unit_Relationship:Enemy": 10.0,
+                        "OnPathedClosestProximityAdjacentFeature_EntityTag:Unit_Relationship:Enemy": 1.0,
+                        "RandomFeature": 0.05
                     },
                     "Capture": {
+                        "AlongPathedClosestProximityFeature_Relationship:Neutral_CanBeCaptured:true": 10.0,
+                        "AlongPathedClosestProximityFeature_Relationship:Enemy_CanBeCaptured:true": 10.0,
+                        "NextToOwnNetworkFeature": 0.2,
+                        "RandomFeature": 0.05,
+                        "OnPathedClosestProximityFeature_Relationship:Neutral_CanBeCaptured:true": 2.0,
+                        "OnPathedClosestProximityFeature_Relationship:Enemy_CanBeCaptured:true": 3.0
                     },
                     "Defence": {},
-                    "Purchase": {
-                    }
+                    "Purchase": {}
                 }
             },
             "EntityOverrides": {
