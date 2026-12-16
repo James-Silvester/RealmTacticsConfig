@@ -1,7 +1,7 @@
 version |   name            |   filename        |   isFile  |   path        |   onUi    |   uiPath  |   action    |   subMeta |   env     |   notes
 1       |   Maps            |   maps            |   0       |   /           |   1       |   /       |   folder      |   0       |   0       |   Hacktics Style Maps
 1       |   Entities        |   entities        |   0       |   /           |   0       |   /       |   folder      |   0       |   0       |   Hacktics Style Entities
-2       |   AI              |   ai              |   0       |   /           |   0       |   /       |   folder      |   0       |   0       |   AI which powers the Hacktics Maps
+3       |   AI              |   ai              |   0       |   /           |   0       |   /       |   folder      |   0       |   0       |   AI which powers the Hacktics Maps
 1       |   Assets          |   assets          |   0       |   /           |   0       |   /       |   folder      |   0       |   0       |   Asset folder that holds referenceable assets
 
 4       |   env             |   env             |   1       |   /           |   0       |   /       |   -           |   0       |   1       |   Enviroment setup for this version of Hacktics
